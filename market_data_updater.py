@@ -144,6 +144,7 @@ SYMBOLS_CONFIG = {
     '标普500': {'code': '^GSPC', 'market': 'US'},
     '印度': {'code': '^BSESN', 'market': 'IN'},
     '德国DAX': {'code': '^GDAXI', 'market': 'DE'},
+    '法国CAC40': {'code': '^FCHI', 'market': 'FR'},
         # ========== 新增：原油和油气指数 ==========
     '原油(WTI)': {
         'code': 'CL=F',           # 雅虎财经连续合约代码
@@ -178,6 +179,7 @@ MARKET_BENCHMARKS = {
     'US': {'name': '美国股市', 'code': '^GSPC'},
     'HK': {'name': '香港股市', 'code': '^HSI'},
     'DE': {'name': '德国股市', 'code': '^GDAXI'},
+    'FR': {'name': '法国股市', 'code': '^FCHI'},
     'IN': {'name': '印度股市', 'code': '^BSESN'},
     'COMEX': {'name': '黄金期货', 'code': 'GC=F'},
     'DCE': {'name': '大连商品交易所', 'code': 'KQ.i@DCE.m'}
@@ -700,7 +702,7 @@ def export_data_to_csv(db_path, data_dir):
         # 市场名称映射
         market_names = {
             'CN': '中国A股', 'US': '美国股市', 'HK': '香港股市',
-            'DE': '德国股市', 'IN': '印度股市', 'COMEX': '黄金期货', 'DCE': '大连商品交易所'
+            'DE': '德国股市', 'FR': '法国股市', 'IN': '印度股市', 'COMEX': '黄金期货', 'DCE': '大连商品交易所'
         }
         
         # 创建报告内容
